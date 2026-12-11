@@ -1,43 +1,55 @@
 
 <div align="center">
 
-# PRIYONATH
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:7B2FF7,100:00D4FF&height=220&section=header&text=PRIYONATH&fontSize=60&fontColor=FFFFFF&fontAlignY=40&desc=ASPIRING%20SOFTWARE%20DEVELOPER&descSize=17&descAlignY=62&animation=fadeIn"/>
 
-### ASPIRING SOFTWARE DEVELOPER
+### `Computer Science & Technology`
 
-**Computer Science & Technology | Diploma Student**
+**Diploma Student | Aspiring Software Developer**
 
-Building Knowledge. Developing Skills. Creating Solutions.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Priyonath;Passionate+About+Technology;Learning+%26+Building+Every+Day;Future+Software+Developer" />
 
-[GitHub Profile](https://github.com/Priyonath) • [Repositories](https://github.com/Priyonath?tab=repositories)
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=2&section=header" width="100%"/>
+<a href="https://github.com/Priyonath">
+<img src="https://img.shields.io/badge/GitHub-Priyonath-7B2FF7?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Priyonath?tab=repositories">
+<img src="https://img.shields.io/badge/Repositories-Explore-00BFFF?style=for-the-badge&logo=git&logoColor=white"/>
+</a>
 
 </div>
 
-## ABOUT ME
+---
 
-I'm **Priyonath**, a Computer Science & Technology diploma student passionate about software development, programming, and modern technologies.
+## `01.` About Me
 
-I enjoy exploring programming concepts, learning development tools, and building practical applications.
+<img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-- **Education:** Diploma in Computer Science & Technology
-- **Career Goal:** Software Developer
-- **Interests:** Web Development, Java Programming, Database Management
-- **Currently:** Improving my technical and development skills.
-- **Open To:** Learning opportunities and internships.
+Hi, I'm **Priyonath** — a Computer Science & Technology diploma student interested in software development and programming.
+
+I enjoy learning new technologies, exploring development tools, and building practical applications.
+
+- Education: Diploma in Computer Science & Technology
+- Role: Aspiring Software Developer
+- Interests: Software & Web Development
+- Focus: Programming and Database Management
+- Goal: Grow as a professional software developer.
+
+<br clear="right"/>
 
 ---
 
-## TECHNICAL SKILLS
+## `02.` Tech Stack
 
-**Programming & Web Technologies**
+### Programming & Web Development
 
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,java,mysql&theme=dark"/>
 </p>
 
-**Tools & Platforms**
+### Tools & Platforms
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
@@ -45,60 +57,60 @@ I enjoy exploring programming concepts, learning development tools, and building
 
 ---
 
-## FEATURED PROJECTS
-
-Explore my repositories to discover my learning journey, practical implementations, and development work.
+## `03.` Featured Projects
 
 <div align="center">
 
 <a href="https://github.com/Priyonath?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-000000?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_MY_PROJECTS-7B2FF7?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
+Explore my repositories to see my practical work, experiments, and learning progress.
+
 ---
 
-## GITHUB STATISTICS
+## `04.` GitHub Statistics
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=Priyonath&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC&icon_color=FFFFFF"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Priyonath&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7B2FF7&icon_color=00D4FF&text_color=FFFFFF"/>
 
 <br/>
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyonath&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyonath&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=FFFFFF"/>
 
 </div>
 
 ---
 
-## CONTRIBUTION STREAK
+## `05.` Contribution Streak
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Priyonath&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=CCCCCC&currStreakLabel=FFFFFF" width="95%"/>
+<img width="100%" src="https://streak-stats.demolab.com?user=Priyonath&theme=tokyonight&hide_border=true&background=0D1117&ring=7B2FF7&fire=00D4FF&currStreakLabel=00D4FF"/>
 
 </div>
 
 ---
 
-## CONTRIBUTION ACTIVITY
+## `06.` Contribution Graph
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Priyonath&bg_color=000000&color=FFFFFF&line=888888&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Priyonath&bg_color=0D1117&color=00D4FF&line=7B2FF7&point=FFFFFF&area=true&hide_border=true"/>
 
 </div>
 
 ---
 
-## CONNECT WITH ME
+## `07.` Connect With Me
 
 <div align="center">
 
 <a href="https://github.com/Priyonath">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -107,10 +119,10 @@ Explore my repositories to discover my learning journey, practical implementatio
 
 <div align="center">
 
-### CONTINUOUS LEARNING. CONSISTENT DEVELOPMENT.
+### `CODE • CREATE • INNOVATE`
 
-*Focused on growth. Driven by curiosity. Committed to excellence.*
+**Learning Today. Building Tomorrow.**
 
-**PRIYONATH**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:7B2FF7,100:090979&height=120&section=footer"/>
 
 </div>
