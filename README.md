@@ -1,115 +1,105 @@
 
-<!-- PREMIUM GITHUB PROFILE README -->
-
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:09090F,50:5B21B6,100:09090F&text=PRIYONATH&fontColor=FFFFFF&fontSize=65&fontAlignY=50&desc=Aspiring%20Software%20Developer&descAlignY=70&descSize=18&animation=fadeIn" width="100%" />
+# PRIYONATH
 
-  <h3>Computer Science & Technology | Diploma Student</h3>
+### ASPIRING SOFTWARE DEVELOPER
 
-  <p>
-    <a href="https://github.com/Priyonath">
-      <img src="https://img.shields.io/badge/GitHub-Priyonath-181717?style=for-the-badge&logo=github&logoColor=white" />
-    </a>
-    <img src="https://img.shields.io/badge/Focus-Software%20Development-7C3AED?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Status-Open%20to%20Learning-A78BFA?style=for-the-badge" />
-  </p>
+**Computer Science & Technology | Diploma Student**
 
-  <p>
-    <i>Building skills. Writing code. Creating possibilities.</i>
-  </p>
+Building Knowledge. Developing Skills. Creating Solutions.
+
+[GitHub Profile](https://github.com/Priyonath) • [Repositories](https://github.com/Priyonath?tab=repositories)
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=2&section=header" width="100%"/>
 
 </div>
 
----
+## ABOUT ME
 
-## About Me
+I'm **Priyonath**, a Computer Science & Technology diploma student passionate about software development, programming, and modern technologies.
 
-Hello! I'm **Priyonath**, an aspiring software developer pursuing a Diploma in Computer Science & Technology.
+I enjoy exploring programming concepts, learning development tools, and building practical applications.
 
-I'm passionate about technology, programming, and building practical solutions through software development.
-
-- Currently pursuing a Diploma in Computer Science & Technology.
-- Interested in software development and web technologies.
-- Learning and improving my programming skills.
-- Exploring database management and software engineering.
-- Open to learning opportunities and internships.
-
-**My goal:** To grow into a skilled software developer by continuously learning and building meaningful projects.
+- **Education:** Diploma in Computer Science & Technology
+- **Career Goal:** Software Developer
+- **Interests:** Web Development, Java Programming, Database Management
+- **Currently:** Improving my technical and development skills.
+- **Open To:** Learning opportunities and internships.
 
 ---
 
-## Technical Skills
+## TECHNICAL SKILLS
 
-### Programming & Web Technologies
+**Programming & Web Technologies**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,java,mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,java,mysql&theme=dark"/>
 </p>
 
-### Tools & Platforms
+**Tools & Platforms**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
 </p>
 
 ---
 
-## Featured Projects
+## FEATURED PROJECTS
 
-I use GitHub to document my learning journey and showcase my development work.
-
-> Explore my repositories for projects, experiments, and practical implementations.
+Explore my repositories to discover my learning journey, practical implementations, and development work.
 
 <div align="center">
 
-  <a href="https://github.com/Priyonath?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20My%20Repositories-7C3AED?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+<a href="https://github.com/Priyonath?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-000000?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## GitHub Statistics
+## GITHUB STATISTICS
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Priyonath&show_icons=true&hide_border=true&bg_color=09090F&title_color=A78BFA&icon_color=8B5CF6&text_color=E5E7EB&ring_color=8B5CF6" />
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=Priyonath&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC&icon_color=FFFFFF"/>
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyonath&layout=compact&hide_border=true&bg_color=09090F&title_color=A78BFA&text_color=E5E7EB" />
+<br/>
+
+<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyonath&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC"/>
 
 </div>
 
 ---
 
-## Contribution Streak
+## CONTRIBUTION STREAK
 
 <div align="center">
 
-  <img src="https://streak-stats.demolab.com?user=Priyonath&theme=midnight-purple&hide_border=true&background=09090F&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" width="80%" />
+<img src="https://streak-stats.demolab.com?user=Priyonath&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=CCCCCC&currStreakLabel=FFFFFF" width="95%"/>
 
 </div>
 
 ---
 
-## Contribution Activity
+## CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Priyonath&bg_color=09090F&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Priyonath&bg_color=000000&color=FFFFFF&line=888888&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
 </div>
 
 ---
 
-## Connect With Me
+## CONNECT WITH ME
 
 <div align="center">
 
-  <a href="https://github.com/Priyonath">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+<a href="https://github.com/Priyonath">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
@@ -117,12 +107,10 @@ I use GitHub to document my learning journey and showcase my development work.
 
 <div align="center">
 
-  <h3>Thanks for Visiting My Profile!</h3>
+### CONTINUOUS LEARNING. CONSISTENT DEVELOPMENT.
 
-  <p>
-    <i>"Consistency, curiosity, and continuous improvement — one line of code at a time."</i>
-  </p>
+*Focused on growth. Driven by curiosity. Committed to excellence.*
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B21B6,50:3B0764,100:09090F&height=100&section=footer" width="100%" />
+**PRIYONATH**
 
 </div>
